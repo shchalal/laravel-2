@@ -1,28 +1,3 @@
-<h2>Список composer-пакетов после установки</h2>
-<p>fakerphp/faker       1.24.1  Faker is a PHP library that generates fake data for you.
-laravel/framework    12.38.1 The Laravel Framework.ядро фреймворка
-laravel/pail         1.2.3   Easily delve into your Laravel application's log files directly from the command line. логи в консоли
-laravel/pint         1.25.1  An opinionated code formatter for PHP.форматтер PHP-кода (PSR-12)
-laravel/sail         1.48.0  Docker files for running a basic Laravel application.локальная Docker-среда
-laravel/tinker       2.10.1  Powerful REPL for the Laravel framework.
-mockery/mockery      1.6.12  Mockery is a simple yet flexible PHP mock object framework моки в тестах
-nunomaduro/collision 8.8.2   Cli error handling for console/command-line PHP applications. дружелюбные ошибки в CLI
-phpunit/phpunit      11.5.44 The PHP Unit Testing framework.тестирование</p>
-<h2>Что в директории config</h2>
-<p>app.php — общее: имя приложения, тайм-зона, провайдеры.
-auth.php — аутентификация пользователей.
-broadcasting.php — трансляция событий.
-cache.php — драйверы/сторанжи кэша.
-database.php — подключения к базам (mysql, sqlite и т. д.).
-filesystems.php — диски: local/public/s3 и т. п.
-logging.php — каналы логирования 
-mail.php — почта 
-queue.php — очереди и соединения .
-services.php — ключи внешних сервисов.
-session.php — хранение сессий 
-view.php — пути и кэш шаблонов Blade.</p>
-<h2>Где хранится бизнес-логика?</h2>
-<p> Если мы говорим именно о бизнес-логике (не доменной, не программной), то это app/Http. Именно контроллеры определяют где/что выполнять.</p>
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
