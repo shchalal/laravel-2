@@ -4,6 +4,10 @@ use App\Http\Controllers\GroupController;
 use App\Http\Controllers\StudentController;
 use Illuminate\Support\Facades\Route;
 
+
+Route::get('/', [GroupController::class, 'index'])->name('home');
+
+
 Route::resource('groups', GroupController::class)->only([
     'index', 'create', 'store', 'show',
 ]);
@@ -17,4 +21,5 @@ Route::post('groups/{group}/students', [StudentController::class, 'store'])
 
 Route::get('groups/{group}/students/{student}', [StudentController::class, 'show'])
     ->name('groups.students.show');
+
 
